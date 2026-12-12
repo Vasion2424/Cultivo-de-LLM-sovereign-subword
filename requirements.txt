@@ -1,0 +1,2 @@
+torch>=2.7
+matplotlib>=3.8  # solo para report/generar_graficas.py

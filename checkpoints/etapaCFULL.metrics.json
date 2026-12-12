@@ -1,0 +1,1094 @@
+{
+  "dataset": "datos\\data1.txt",
+  "replay_dataset": null,
+  "steps_this_run": 1000,
+  "global_step": 33400,
+  "autosave": true,
+  "autosave_stage": "evaluation",
+  "autosave_interval": 1000,
+  "final_config": {
+    "capacity": 96,
+    "depth": 4,
+    "d_model": 80,
+    "heads": 5,
+    "context": 864,
+    "vocab_size": 1024,
+    "tokenization": "byte-level-bpe-subword"
+  },
+  "train_probe_loss_at_save": 3.4241925922887924,
+  "validation_loss_at_save": 3.5045202477387694,
+  "initial_eval": {
+    "datos\\data1.txt [holdout 5%]": 3.5237268739768544,
+    "datos\\data1_val.txt": 3.5671519830986744
+  },
+  "current_eval": {
+    "datos\\data1.txt [holdout 5%]": 3.5045202477387694,
+    "datos\\data1_val.txt": 3.5442893498039227
+  },
+  "macro_validation_score": 0.9940700655446657,
+  "cultivation_control": {
+    "version": 1,
+    "eval_signature": [
+      "datos\\data1.txt [holdout 5%]",
+      "datos\\data1_val.txt"
+    ],
+    "baseline_eval": {
+      "datos\\data1.txt [holdout 5%]": 3.5237268739768544,
+      "datos\\data1_val.txt": 3.5671519830986744
+    },
+    "best_domain_losses": {
+      "datos\\data1.txt [holdout 5%]": 3.5045202477387694,
+      "datos\\data1_val.txt": 3.5442893498039227
+    },
+    "best_macro_losses": {
+      "datos\\data1.txt [holdout 5%]": 3.5045202477387694,
+      "datos\\data1_val.txt": 3.5442893498039227
+    },
+    "best_macro_score": 0.9940700655446657,
+    "best_checkpoint_score": 0.9943789829208692,
+    "patience_reference_score": 0.9943789829208692,
+    "stale_evaluations": 1,
+    "total_evaluations": 5,
+    "evaluations_since_growth": 13,
+    "growth_validation_history": [
+      0.9983803066721559,
+      0.9967064013308795,
+      0.9955873871544971,
+      0.9943789829208692,
+      0.9940700655446657
+    ],
+    "growth_train_history": [
+      3.466348086648074,
+      3.447704562481878,
+      3.434421223084025,
+      3.4436276435502764,
+      3.4241925922887924
+    ],
+    "evaluation_history": [
+      {
+        "global_step": 32600,
+        "macro_score": 0.9983803066721559,
+        "domain_losses": {
+          "datos\\data1.txt [holdout 5%]": 3.518962780808559,
+          "datos\\data1_val.txt": 3.5604194026595293
+        },
+        "baseline_ratios": {
+          "datos\\data1.txt [holdout 5%]": 0.9986479959035761,
+          "datos\\data1_val.txt": 0.9981126174407358
+        },
+        "retention_penalty": 0.0,
+        "architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 80,
+          "heads": 5,
+          "context": 864,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "stale_evaluations": 0
+      },
+      {
+        "global_step": 32800,
+        "macro_score": 0.9967064013308795,
+        "domain_losses": {
+          "datos\\data1.txt [holdout 5%]": 3.512866474657873,
+          "datos\\data1_val.txt": 3.5546486879213033
+        },
+        "baseline_ratios": {
+          "datos\\data1.txt [holdout 5%]": 0.9969179224987081,
+          "datos\\data1_val.txt": 0.996494880163051
+        },
+        "retention_penalty": 0.0,
+        "architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 80,
+          "heads": 5,
+          "context": 864,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "stale_evaluations": 0
+      },
+      {
+        "global_step": 33000,
+        "macro_score": 0.9955873871544971,
+        "domain_losses": {
+          "datos\\data1.txt [holdout 5%]": 3.508742700979955,
+          "datos\\data1_val.txt": 3.550839894186835
+        },
+        "baseline_ratios": {
+          "datos\\data1.txt [holdout 5%]": 0.9957476349521982,
+          "datos\\data1_val.txt": 0.9954271393567959
+        },
+        "retention_penalty": 0.0,
+        "architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 80,
+          "heads": 5,
+          "context": 864,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "stale_evaluations": 0
+      },
+      {
+        "global_step": 33200,
+        "macro_score": 0.9943789829208692,
+        "domain_losses": {
+          "datos\\data1.txt [holdout 5%]": 3.505841257727007,
+          "datos\\data1_val.txt": 3.5451559706385507
+        },
+        "baseline_ratios": {
+          "datos\\data1.txt [holdout 5%]": 0.9949242330948137,
+          "datos\\data1_val.txt": 0.9938337327469248
+        },
+        "retention_penalty": 0.0,
+        "architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 80,
+          "heads": 5,
+          "context": 864,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "stale_evaluations": 0
+      },
+      {
+        "global_step": 33400,
+        "macro_score": 0.9940700655446657,
+        "domain_losses": {
+          "datos\\data1.txt [holdout 5%]": 3.5045202477387694,
+          "datos\\data1_val.txt": 3.5442893498039227
+        },
+        "baseline_ratios": {
+          "datos\\data1.txt [holdout 5%]": 0.9945493430890094,
+          "datos\\data1_val.txt": 0.9935907880003219
+        },
+        "retention_penalty": 0.0,
+        "architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 80,
+          "heads": 5,
+          "context": 864,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "stale_evaluations": 1
+      }
+    ],
+    "last_growth_global_step": null,
+    "last_growth_score": 1.0,
+    "growth_trial_assessed_for_step": null,
+    "growth_trials_since_best": 0,
+    "best_step": 33400,
+    "best_checkpoint_path": "checkpoints/etapaCFULL.best.pt",
+    "stop_reason": null,
+    "last_architecture": {
+      "capacity": 96,
+      "depth": 4,
+      "d_model": 80,
+      "heads": 5,
+      "context": 864,
+      "vocab_size": 1024,
+      "tokenization": "byte-level-bpe-subword"
+    }
+  },
+  "best_checkpoint_path": "checkpoints/etapaCFULL.best.pt",
+  "diagnosis": {
+    "growth_events": [
+      {
+        "step": 5400,
+        "type": "width",
+        "old_architecture": {
+          "capacity": 32,
+          "depth": 1,
+          "d_model": 32,
+          "heads": 2,
+          "context": 256,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 48,
+          "depth": 1,
+          "d_model": 32,
+          "heads": 2,
+          "context": 256,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 32,
+        "new_capacity": 48,
+        "old_depth": 1,
+        "new_depth": 1,
+        "validation_plateau_gain": 0.008018021109868857,
+        "training_plateau_gain": 0.009973683489943512,
+        "long_validation_plateau_gain": 0.02112137182137225,
+        "long_training_plateau_gain": 0.024733987677340575,
+        "generalization_gap": -0.016783005177089902,
+        "capacity_pressure": true,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 51,
+            "created_paths": 102,
+            "pruned_paths": 389,
+            "pruned_neurons": 43,
+            "conserved_paths": 490111,
+            "conserved_neurons": 15081,
+            "mutated_paths": 1411,
+            "mutated_neurons": 33,
+            "cycles": 5400,
+            "active_neurons": 32,
+            "recently_used_neurons": 32,
+            "capacity": 32,
+            "active_ratio": 1.0,
+            "used_ratio": 1.0
+          }
+        ]
+      },
+      {
+        "step": 7000,
+        "type": "depth",
+        "old_architecture": {
+          "capacity": 48,
+          "depth": 1,
+          "d_model": 32,
+          "heads": 2,
+          "context": 256,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 48,
+          "depth": 2,
+          "d_model": 32,
+          "heads": 2,
+          "context": 256,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 48,
+        "new_capacity": 48,
+        "old_depth": 1,
+        "new_depth": 2,
+        "validation_plateau_gain": 0.006501485089540813,
+        "training_plateau_gain": 0.007992052309880095,
+        "long_validation_plateau_gain": 0.015395705187009253,
+        "long_training_plateau_gain": 0.018309919428659373,
+        "generalization_gap": -0.014750422624781417,
+        "capacity_pressure": true,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 83,
+            "created_paths": 166,
+            "pruned_paths": 432,
+            "pruned_neurons": 66,
+            "conserved_paths": 600455,
+            "conserved_neurons": 20178,
+            "mutated_paths": 1431,
+            "mutated_neurons": 36,
+            "cycles": 7000,
+            "active_neurons": 41,
+            "recently_used_neurons": 37,
+            "capacity": 48,
+            "active_ratio": 0.8541666666666666,
+            "used_ratio": 0.7708333333333334
+          }
+        ]
+      },
+      {
+        "step": 8600,
+        "type": "attention",
+        "old_architecture": {
+          "capacity": 48,
+          "depth": 2,
+          "d_model": 32,
+          "heads": 2,
+          "context": 256,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 48,
+          "depth": 2,
+          "d_model": 48,
+          "heads": 3,
+          "context": 256,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 48,
+        "new_capacity": 48,
+        "old_depth": 2,
+        "new_depth": 2,
+        "validation_plateau_gain": 0.006113821821752184,
+        "training_plateau_gain": 0.008797024416533432,
+        "long_validation_plateau_gain": 0.015095875438662896,
+        "long_training_plateau_gain": 0.021547403442676572,
+        "generalization_gap": -0.007713031965039194,
+        "capacity_pressure": true,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 115,
+            "created_paths": 230,
+            "pruned_paths": 480,
+            "pruned_neurons": 94,
+            "conserved_paths": 698584,
+            "conserved_neurons": 24852,
+            "mutated_paths": 1456,
+            "mutated_neurons": 37,
+            "cycles": 8600,
+            "active_neurons": 45,
+            "recently_used_neurons": 41,
+            "capacity": 48,
+            "active_ratio": 0.9375,
+            "used_ratio": 0.8541666666666666
+          },
+          {
+            "created_neurons": 26,
+            "created_paths": 52,
+            "pruned_paths": 769,
+            "pruned_neurons": 2,
+            "conserved_paths": 98049,
+            "conserved_neurons": 5726,
+            "mutated_paths": 801,
+            "mutated_neurons": 46,
+            "cycles": 1600,
+            "active_neurons": 48,
+            "recently_used_neurons": 47,
+            "capacity": 48,
+            "active_ratio": 1.0,
+            "used_ratio": 0.9791666666666666
+          }
+        ]
+      },
+      {
+        "step": 10800,
+        "type": "context",
+        "old_architecture": {
+          "capacity": 48,
+          "depth": 2,
+          "d_model": 48,
+          "heads": 3,
+          "context": 256,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 48,
+          "depth": 2,
+          "d_model": 48,
+          "heads": 3,
+          "context": 384,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 48,
+        "new_capacity": 48,
+        "old_depth": 2,
+        "new_depth": 2,
+        "validation_plateau_gain": 0.009703950061105512,
+        "training_plateau_gain": 0.00957181951459855,
+        "long_validation_plateau_gain": 0.024695963400258116,
+        "long_training_plateau_gain": 0.026100623465730406,
+        "generalization_gap": -0.0042687003054958355,
+        "capacity_pressure": true,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 159,
+            "created_paths": 318,
+            "pruned_paths": 1983,
+            "pruned_neurons": 138,
+            "conserved_paths": 826593,
+            "conserved_neurons": 31052,
+            "mutated_paths": 1490,
+            "mutated_neurons": 37,
+            "cycles": 10800,
+            "active_neurons": 45,
+            "recently_used_neurons": 42,
+            "capacity": 48,
+            "active_ratio": 0.9375,
+            "used_ratio": 0.875
+          },
+          {
+            "created_neurons": 34,
+            "created_paths": 68,
+            "pruned_paths": 2325,
+            "pruned_neurons": 10,
+            "conserved_paths": 229736,
+            "conserved_neurons": 13991,
+            "mutated_paths": 823,
+            "mutated_neurons": 48,
+            "cycles": 3800,
+            "active_neurons": 48,
+            "recently_used_neurons": 42,
+            "capacity": 48,
+            "active_ratio": 1.0,
+            "used_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "step": 12600,
+        "type": "width",
+        "old_architecture": {
+          "capacity": 48,
+          "depth": 2,
+          "d_model": 48,
+          "heads": 3,
+          "context": 384,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 64,
+          "depth": 2,
+          "d_model": 48,
+          "heads": 3,
+          "context": 384,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 48,
+        "new_capacity": 64,
+        "old_depth": 2,
+        "new_depth": 2,
+        "validation_plateau_gain": 0.00825993347821006,
+        "training_plateau_gain": 0.00941168282070745,
+        "long_validation_plateau_gain": 0.022057956856482833,
+        "long_training_plateau_gain": 0.0256643195486549,
+        "generalization_gap": -0.003948715497442905,
+        "capacity_pressure": true,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 195,
+            "created_paths": 390,
+            "pruned_paths": 2029,
+            "pruned_neurons": 174,
+            "conserved_paths": 922240,
+            "conserved_neurons": 35923,
+            "mutated_paths": 1510,
+            "mutated_neurons": 37,
+            "cycles": 12600,
+            "active_neurons": 45,
+            "recently_used_neurons": 41,
+            "capacity": 48,
+            "active_ratio": 0.9375,
+            "used_ratio": 0.8541666666666666
+          },
+          {
+            "created_neurons": 41,
+            "created_paths": 82,
+            "pruned_paths": 2373,
+            "pruned_neurons": 17,
+            "conserved_paths": 334424,
+            "conserved_neurons": 21202,
+            "mutated_paths": 839,
+            "mutated_neurons": 53,
+            "cycles": 5600,
+            "active_neurons": 48,
+            "recently_used_neurons": 45,
+            "capacity": 48,
+            "active_ratio": 1.0,
+            "used_ratio": 0.9375
+          }
+        ]
+      },
+      {
+        "step": 17200,
+        "type": "depth",
+        "old_architecture": {
+          "capacity": 64,
+          "depth": 2,
+          "d_model": 48,
+          "heads": 3,
+          "context": 384,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 64,
+          "depth": 3,
+          "d_model": 48,
+          "heads": 3,
+          "context": 384,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 64,
+        "new_capacity": 64,
+        "old_depth": 2,
+        "new_depth": 3,
+        "validation_plateau_gain": 0.0035890323714436348,
+        "training_plateau_gain": 0.002546821732425375,
+        "long_validation_plateau_gain": 0.00859098329550953,
+        "long_training_plateau_gain": 0.008511969960965062,
+        "generalization_gap": 0.003006241637336938,
+        "capacity_pressure": false,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 287,
+            "created_paths": 574,
+            "pruned_paths": 2148,
+            "pruned_neurons": 268,
+            "conserved_paths": 1138743,
+            "conserved_neurons": 46400,
+            "mutated_paths": 1562,
+            "mutated_neurons": 37,
+            "cycles": 17200,
+            "active_neurons": 43,
+            "recently_used_neurons": 38,
+            "capacity": 64,
+            "active_ratio": 0.671875,
+            "used_ratio": 0.59375
+          },
+          {
+            "created_neurons": 87,
+            "created_paths": 174,
+            "pruned_paths": 2434,
+            "pruned_neurons": 47,
+            "conserved_paths": 580687,
+            "conserved_neurons": 44237,
+            "mutated_paths": 884,
+            "mutated_neurons": 71,
+            "cycles": 10200,
+            "active_neurons": 64,
+            "recently_used_neurons": 63,
+            "capacity": 64,
+            "active_ratio": 1.0,
+            "used_ratio": 0.984375
+          }
+        ]
+      },
+      {
+        "step": 19000,
+        "type": "attention",
+        "old_architecture": {
+          "capacity": 64,
+          "depth": 3,
+          "d_model": 48,
+          "heads": 3,
+          "context": 384,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 64,
+          "depth": 3,
+          "d_model": 64,
+          "heads": 4,
+          "context": 384,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 64,
+        "new_capacity": 64,
+        "old_depth": 3,
+        "new_depth": 3,
+        "validation_plateau_gain": 0.0031811576513128825,
+        "training_plateau_gain": 0.0047617812443620615,
+        "long_validation_plateau_gain": 0.00867182839714068,
+        "long_training_plateau_gain": 0.0088191869815382,
+        "generalization_gap": 0.006940886885337688,
+        "capacity_pressure": false,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 323,
+            "created_paths": 646,
+            "pruned_paths": 2195,
+            "pruned_neurons": 303,
+            "conserved_paths": 1220185,
+            "conserved_neurons": 50408,
+            "mutated_paths": 1582,
+            "mutated_neurons": 38,
+            "cycles": 19000,
+            "active_neurons": 44,
+            "recently_used_neurons": 39,
+            "capacity": 64,
+            "active_ratio": 0.6875,
+            "used_ratio": 0.609375
+          },
+          {
+            "created_neurons": 91,
+            "created_paths": 182,
+            "pruned_paths": 2448,
+            "pruned_neurons": 51,
+            "conserved_paths": 674654,
+            "conserved_neurons": 53931,
+            "mutated_paths": 887,
+            "mutated_neurons": 72,
+            "cycles": 12000,
+            "active_neurons": 64,
+            "recently_used_neurons": 64,
+            "capacity": 64,
+            "active_ratio": 1.0,
+            "used_ratio": 1.0
+          },
+          {
+            "created_neurons": 36,
+            "created_paths": 72,
+            "pruned_paths": 1472,
+            "pruned_neurons": 2,
+            "conserved_paths": 89307,
+            "conserved_neurons": 7220,
+            "mutated_paths": 889,
+            "mutated_neurons": 55,
+            "cycles": 1800,
+            "active_neurons": 58,
+            "recently_used_neurons": 57,
+            "capacity": 64,
+            "active_ratio": 0.90625,
+            "used_ratio": 0.890625
+          }
+        ]
+      },
+      {
+        "step": 20600,
+        "type": "context",
+        "old_architecture": {
+          "capacity": 64,
+          "depth": 3,
+          "d_model": 64,
+          "heads": 4,
+          "context": 384,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 64,
+          "depth": 3,
+          "d_model": 64,
+          "heads": 4,
+          "context": 576,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 64,
+        "new_capacity": 64,
+        "old_depth": 3,
+        "new_depth": 3,
+        "validation_plateau_gain": 0.003585140853297156,
+        "training_plateau_gain": 0.0010629523857222972,
+        "long_validation_plateau_gain": 0.008605451098168255,
+        "long_training_plateau_gain": 0.006128696238895655,
+        "generalization_gap": 0.0078001591850651465,
+        "capacity_pressure": false,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 355,
+            "created_paths": 710,
+            "pruned_paths": 3637,
+            "pruned_neurons": 334,
+            "conserved_paths": 1290973,
+            "conserved_neurons": 54071,
+            "mutated_paths": 1601,
+            "mutated_neurons": 39,
+            "cycles": 20600,
+            "active_neurons": 45,
+            "recently_used_neurons": 38,
+            "capacity": 64,
+            "active_ratio": 0.703125,
+            "used_ratio": 0.59375
+          },
+          {
+            "created_neurons": 93,
+            "created_paths": 186,
+            "pruned_paths": 4510,
+            "pruned_neurons": 53,
+            "conserved_paths": 754757,
+            "conserved_neurons": 62445,
+            "mutated_paths": 891,
+            "mutated_neurons": 75,
+            "cycles": 13600,
+            "active_neurons": 64,
+            "recently_used_neurons": 61,
+            "capacity": 64,
+            "active_ratio": 1.0,
+            "used_ratio": 0.953125
+          },
+          {
+            "created_neurons": 42,
+            "created_paths": 84,
+            "pruned_paths": 3343,
+            "pruned_neurons": 2,
+            "conserved_paths": 142549,
+            "conserved_neurons": 17179,
+            "mutated_paths": 905,
+            "mutated_neurons": 64,
+            "cycles": 3400,
+            "active_neurons": 64,
+            "recently_used_neurons": 63,
+            "capacity": 64,
+            "active_ratio": 1.0,
+            "used_ratio": 0.984375
+          }
+        ]
+      },
+      {
+        "step": 24400,
+        "type": "width",
+        "old_architecture": {
+          "capacity": 64,
+          "depth": 3,
+          "d_model": 64,
+          "heads": 4,
+          "context": 576,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 96,
+          "depth": 3,
+          "d_model": 64,
+          "heads": 4,
+          "context": 576,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 64,
+        "new_capacity": 96,
+        "old_depth": 3,
+        "new_depth": 3,
+        "validation_plateau_gain": 0.0034393908309165145,
+        "training_plateau_gain": 0.0014454180166614463,
+        "long_validation_plateau_gain": 0.009029860921930007,
+        "long_training_plateau_gain": 0.009428630141243443,
+        "generalization_gap": 0.009163634087793264,
+        "capacity_pressure": false,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 431,
+            "created_paths": 862,
+            "pruned_paths": 3736,
+            "pruned_neurons": 409,
+            "conserved_paths": 1434630,
+            "conserved_neurons": 62894,
+            "mutated_paths": 1643,
+            "mutated_neurons": 41,
+            "cycles": 24400,
+            "active_neurons": 46,
+            "recently_used_neurons": 40,
+            "capacity": 64,
+            "active_ratio": 0.71875,
+            "used_ratio": 0.625
+          },
+          {
+            "created_neurons": 97,
+            "created_paths": 194,
+            "pruned_paths": 4534,
+            "pruned_neurons": 57,
+            "conserved_paths": 933340,
+            "conserved_neurons": 84739,
+            "mutated_paths": 892,
+            "mutated_neurons": 75,
+            "cycles": 17400,
+            "active_neurons": 64,
+            "recently_used_neurons": 63,
+            "capacity": 64,
+            "active_ratio": 1.0,
+            "used_ratio": 0.984375
+          },
+          {
+            "created_neurons": 44,
+            "created_paths": 88,
+            "pruned_paths": 3657,
+            "pruned_neurons": 4,
+            "conserved_paths": 265348,
+            "conserved_neurons": 38312,
+            "mutated_paths": 908,
+            "mutated_neurons": 65,
+            "cycles": 7200,
+            "active_neurons": 64,
+            "recently_used_neurons": 62,
+            "capacity": 64,
+            "active_ratio": 1.0,
+            "used_ratio": 0.96875
+          }
+        ]
+      },
+      {
+        "step": 26000,
+        "type": "depth",
+        "old_architecture": {
+          "capacity": 96,
+          "depth": 3,
+          "d_model": 64,
+          "heads": 4,
+          "context": 576,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 64,
+          "heads": 4,
+          "context": 576,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 96,
+        "new_capacity": 96,
+        "old_depth": 3,
+        "new_depth": 4,
+        "validation_plateau_gain": 0.0028952074186657066,
+        "training_plateau_gain": 0.0030503518822782476,
+        "long_validation_plateau_gain": 0.007324124056396003,
+        "long_training_plateau_gain": 0.008179475167079219,
+        "generalization_gap": 0.009920571005178713,
+        "capacity_pressure": false,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 463,
+            "created_paths": 926,
+            "pruned_paths": 3772,
+            "pruned_neurons": 441,
+            "conserved_paths": 1491405,
+            "conserved_neurons": 66498,
+            "mutated_paths": 1658,
+            "mutated_neurons": 41,
+            "cycles": 26000,
+            "active_neurons": 46,
+            "recently_used_neurons": 40,
+            "capacity": 96,
+            "active_ratio": 0.4791666666666667,
+            "used_ratio": 0.4166666666666667
+          },
+          {
+            "created_neurons": 129,
+            "created_paths": 258,
+            "pruned_paths": 4548,
+            "pruned_neurons": 74,
+            "conserved_paths": 1006467,
+            "conserved_neurons": 95155,
+            "mutated_paths": 915,
+            "mutated_neurons": 87,
+            "cycles": 19000,
+            "active_neurons": 79,
+            "recently_used_neurons": 75,
+            "capacity": 96,
+            "active_ratio": 0.8229166666666666,
+            "used_ratio": 0.78125
+          },
+          {
+            "created_neurons": 76,
+            "created_paths": 152,
+            "pruned_paths": 3721,
+            "pruned_neurons": 11,
+            "conserved_paths": 320400,
+            "conserved_neurons": 47749,
+            "mutated_paths": 939,
+            "mutated_neurons": 85,
+            "cycles": 8800,
+            "active_neurons": 89,
+            "recently_used_neurons": 81,
+            "capacity": 96,
+            "active_ratio": 0.9270833333333334,
+            "used_ratio": 0.84375
+          }
+        ]
+      },
+      {
+        "step": 27800,
+        "type": "attention",
+        "old_architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 64,
+          "heads": 4,
+          "context": 576,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 80,
+          "heads": 5,
+          "context": 576,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 96,
+        "new_capacity": 96,
+        "old_depth": 4,
+        "new_depth": 4,
+        "validation_plateau_gain": 0.002102619251723367,
+        "training_plateau_gain": 0.002672630490359287,
+        "long_validation_plateau_gain": 0.006277183017621686,
+        "long_training_plateau_gain": 0.008371034548080827,
+        "generalization_gap": 0.013774612143452167,
+        "capacity_pressure": false,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 499,
+            "created_paths": 998,
+            "pruned_paths": 3811,
+            "pruned_neurons": 473,
+            "conserved_paths": 1555125,
+            "conserved_neurons": 70526,
+            "mutated_paths": 1682,
+            "mutated_neurons": 41,
+            "cycles": 27800,
+            "active_neurons": 50,
+            "recently_used_neurons": 43,
+            "capacity": 96,
+            "active_ratio": 0.5208333333333334,
+            "used_ratio": 0.4479166666666667
+          },
+          {
+            "created_neurons": 165,
+            "created_paths": 330,
+            "pruned_paths": 4572,
+            "pruned_neurons": 96,
+            "conserved_paths": 1092001,
+            "conserved_neurons": 109607,
+            "mutated_paths": 946,
+            "mutated_neurons": 101,
+            "cycles": 20800,
+            "active_neurons": 93,
+            "recently_used_neurons": 89,
+            "capacity": 96,
+            "active_ratio": 0.96875,
+            "used_ratio": 0.9270833333333334
+          },
+          {
+            "created_neurons": 94,
+            "created_paths": 188,
+            "pruned_paths": 3769,
+            "pruned_neurons": 22,
+            "conserved_paths": 372132,
+            "conserved_neurons": 61075,
+            "mutated_paths": 962,
+            "mutated_neurons": 97,
+            "cycles": 10600,
+            "active_neurons": 96,
+            "recently_used_neurons": 88,
+            "capacity": 96,
+            "active_ratio": 1.0,
+            "used_ratio": 0.9166666666666666
+          },
+          {
+            "created_neurons": 36,
+            "created_paths": 72,
+            "pruned_paths": 1759,
+            "pruned_neurons": 2,
+            "conserved_paths": 70938,
+            "conserved_neurons": 7134,
+            "mutated_paths": 1373,
+            "mutated_neurons": 54,
+            "cycles": 1800,
+            "active_neurons": 58,
+            "recently_used_neurons": 57,
+            "capacity": 96,
+            "active_ratio": 0.6041666666666666,
+            "used_ratio": 0.59375
+          }
+        ]
+      },
+      {
+        "step": 29400,
+        "type": "context",
+        "old_architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 80,
+          "heads": 5,
+          "context": 576,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "new_architecture": {
+          "capacity": 96,
+          "depth": 4,
+          "d_model": 80,
+          "heads": 5,
+          "context": 864,
+          "vocab_size": 1024,
+          "tokenization": "byte-level-bpe-subword"
+        },
+        "old_capacity": 96,
+        "new_capacity": 96,
+        "old_depth": 4,
+        "new_depth": 4,
+        "validation_plateau_gain": 0.0031675932997769825,
+        "training_plateau_gain": 0.002472515617467589,
+        "long_validation_plateau_gain": 0.00686517279551265,
+        "long_training_plateau_gain": 0.0037819224425997434,
+        "generalization_gap": 0.013741672757607584,
+        "capacity_pressure": false,
+        "block_reports_before_growth": [
+          {
+            "created_neurons": 531,
+            "created_paths": 1062,
+            "pruned_paths": 5447,
+            "pruned_neurons": 503,
+            "conserved_paths": 1610733,
+            "conserved_neurons": 74077,
+            "mutated_paths": 1698,
+            "mutated_neurons": 45,
+            "cycles": 29400,
+            "active_neurons": 52,
+            "recently_used_neurons": 43,
+            "capacity": 96,
+            "active_ratio": 0.5416666666666666,
+            "used_ratio": 0.4479166666666667
+          },
+          {
+            "created_neurons": 181,
+            "created_paths": 362,
+            "pruned_paths": 7562,
+            "pruned_neurons": 109,
+            "conserved_paths": 1169403,
+            "conserved_neurons": 123859,
+            "mutated_paths": 964,
+            "mutated_neurons": 108,
+            "cycles": 22400,
+            "active_neurons": 96,
+            "recently_used_neurons": 96,
+            "capacity": 96,
+            "active_ratio": 1.0,
+            "used_ratio": 1.0
+          },
+          {
+            "created_neurons": 94,
+            "created_paths": 188,
+            "pruned_paths": 6863,
+            "pruned_neurons": 22,
+            "conserved_paths": 418306,
+            "conserved_neurons": 72825,
+            "mutated_paths": 962,
+            "mutated_neurons": 97,
+            "cycles": 12200,
+            "active_neurons": 96,
+            "recently_used_neurons": 87,
+            "capacity": 96,
+            "active_ratio": 1.0,
+            "used_ratio": 0.90625
+          },
+          {
+            "created_neurons": 68,
+            "created_paths": 136,
+            "pruned_paths": 3752,
+            "pruned_neurons": 7,
+            "conserved_paths": 106452,
+            "conserved_neurons": 17880,
+            "mutated_paths": 1414,
+            "mutated_neurons": 82,
+            "cycles": 3400,
+            "active_neurons": 85,
+            "recently_used_neurons": 84,
+            "capacity": 96,
+            "active_ratio": 0.8854166666666666,
+            "used_ratio": 0.875
+          }
+        ]
+      }
+    ]
+  }
+}

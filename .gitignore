@@ -1,0 +1,13 @@
+__pycache__/
+*.bak
+.cultivo_cache/
+checkpoints/*.tmp
+checkpoints/*.pt.tmp
+_notas/
+*.pyc
+.venv/
+venv/
+*.resumed.pt
+*.desde_cero.pt
+smoke*
+out/
