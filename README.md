@@ -218,7 +218,7 @@ How this repository serves as the base for future research: it fixes the baselin
 
 ## 12. License
 
-MIT License, Copyright (c) 2026 vasion2424. See [LICENSE](LICENSE).
+MIT License, Copyright (c) 2026 SPEAKO91. See [LICENSE](LICENSE).
 
 ---
 
